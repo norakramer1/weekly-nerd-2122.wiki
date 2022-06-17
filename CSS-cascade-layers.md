@@ -15,4 +15,33 @@ You can start by using `@layer` and assigning it a name and giving it values lik
 
 ```
 
-But you can also define and `@layer statement without assigning it anything by using `@layer reset;` Cascade layers are sorted by which one appears first, so if you have a layer called `theme` which you declare first and a layer called `base` which is declared second, `theme` is first and then `base`. If you wan to come back and add styles to `theme` later in your code, it appends that CSS to `theme` so it will be higher than `base`.
+But you can also define and `@layer` statement without assigning it anything by using `@layer reset;` Cascade layers are sorted by which one appears first, so if you have a layer called `theme` which you declare first and a layer called `base` which is declared second, `theme` is first and then `base`. If you wan to come back and add styles to `theme` later in your code, it appends that CSS to `theme` so it will be higher than `base`. You do not have to name a layer you can use it by just saying `@layer` but this does mean you can't appens styles to it, declaring it more than once makes more unnamed layers.
+
+
+## Unlayered styles
+Styles that do not have layers will be collected in it's own layer and will be positioned last in the Layer Order, below all other layers. This way unlayered styles will always override layered styles.
+
+## Nesting layers
+Let's say you have a `theme` layer and a `base` layer again, and `base` also had a layer, you can use them like this
+
+
+```
+
+@layer theme {
+  body {
+margin: 0;
+}
+
+@layer base {
+  @layer innerbase { 
+    body { 
+margin: 0; 
+}
+  }
+
+```
+
+## Layers and @media
+When `@layer` is used in a media query and it does not currently equate to `true`, the layer will not be used in the Layer Order. When that changes and the media query equates to true `@layer` will be re-evaluated.
+
+Support for @layer has experimental support in most browsers.
