@@ -14,8 +14,23 @@ Fenna de Wilde is frontend developer at Bakken & Bæck. She studied CMD at the H
 
 
 - Krijn Hoetmer
-Krijn Hoetmer is frontend web developer. In his talk he showed us how he made a digital badminton 
+Krijn Hoetmer is frontend web developer. In his talk he showed us how he made a digital scoreboard for this badminton club. At the badminton courts the club put up screens that showed the scoreboard. Every user could scan a QR code with their phone and keep the score on the board. The board showed edits to the score live. Besides keeping score you can edit the names and colors for the users playing the game. He started this project by first interviewing users on the court about their needs for a scoreboard. He said he wanted the app to be as easy and simple to use as a physical scoreboard so he did not want too many functions or a complicated interface. Every release he tested the app with real users during real games to see if the app fit their needs. All of the bugs and noted he kept to develop the app further. Something he also encountered was that he had to tell the client he worked for (the badminton club) 'no' sometimes. Maybe they wanted features that strayed too far from the original physical scoreboard.
+
+Some things he learned developing this were:
+
+- HTML first (a solid base is the most important)
+- Keep it simple and as close to a physical scoreboard
+- Progressive enhancement is important
+- Everything you make will be mis-used so do not only think of the perfect scenario
+
+What he wants to develop in further releases are:
+
+- Livestreaming the games on YouTube
+- Make the app clear for all users, he saw that not all users get the app in one go
+- The concept maybe still srayed to far from the physical scoreboard
+
 - Vitaly Friedman
+
 - Chanel 
 - Léonie Watson
 - Rian Rietveld -> gemist ivm testen voor HCD
