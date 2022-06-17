@@ -80,8 +80,19 @@ Vitaly works for Smashing Magazine and gave a talk about designing complex inter
 
 
 
-
-
 - Chanel 
+Chanel is developer and works at Triple
+
+School differs wildly from the work field 
+- map structuur 
+- Use of git
+- Uses frameworks instead of Vanilla
+- Use typescript the handle errors and buggy code
+- Consistency is handles by using Prettier and ESLint
+- Sass is used over CSS for maintainable code and less bugs/ repeating code
+- Buildtools like Webpack or Vite are used so the server/browser is able to read all documents
+- New Javascript support for older browsers is done using Babel
+- Deployment is done using Azure and Azure devops pipelines
+
 - Léonie Watson
 - Rian Rietveld -> gemist ivm testen voor HCD
