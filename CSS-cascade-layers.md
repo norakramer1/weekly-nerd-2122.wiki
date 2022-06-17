@@ -47,7 +47,7 @@ When `@layer` is used in a media query and it does not currently equate to `true
 Support for @layer has experimental support in most browsers.
 
 
-Sources:
+## Sources:
 
 - B., & B. (2021, 15 september). The Future of CSS: Cascade Layers (CSS @layer). Bram.Us. Geraadpleegd op 17 juni 2022, van https://www.bram.us/2021/09/15/the-future-of-css-cascade-layers-css-at-layer/
 
