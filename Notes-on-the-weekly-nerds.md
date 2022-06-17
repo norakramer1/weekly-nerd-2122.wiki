@@ -30,6 +30,57 @@ What he wants to develop in further releases are:
 - The concept maybe still srayed to far from the physical scoreboard
 
 - Vitaly Friedman
+Vitaly works for Smashing Magazine and gave a talk about designing complex interfaces. This generally means websites with a lot of information  and therefore complex navigation, multiple page forms, complex tables and websites or applications built for professionals. He showed that you do not always have to completely understand everything about the field or work you are designing for to make a good interface. Also, complex interfaces deal with big information density.
+
+### Inherently complex
+- Some interfaces are designed for experts
+- Or for organisations like the EU
+- Complex and dense information can not be changed
+- You can only help users to navigate the information 
+
+### Data managers
+- A lot of the time they have accompanying software you have to implement
+- They also can have multiple page complex forms
+
+### Information systems
+- For example an information system for ambulance operators which feature urgency above all
+- Big store dashboards
+- Cash registers (often outdated software)
+
+### Navigation
+- Complex navigation -> usually hovers for the navigation
+- Or opening of menu's by click
+- By using a combination of click and hover you are able to see multiple levels of navigation at once
+- Boring WORKS in this case
+- Layered Navigation
+  - by clicking on an item in the top-level navigation it shows a new layer so you can make the search more specific whithout going through a 
+    lot of screens.
+
+### Sidebars
+- Make sure that clicks to a new page never scrolls to the top of a page, this makes navigation confusing
+- Losing the sidebar when exploring the pages loses context -> BE CONSISTENT
+
+### A-Z pattern
+- Filtering by a list of keywords in alphabetical order
+- Keywords have to be precise
+
+### Sideways breadcrumbs (Home -> page -> content)
+- How do you navigate sibling pages?
+- Use the dropdown and sidebar at the same time
+
+### Dynamic filters
+- Remember the choices the user makes
+- Don't reload everytime you click a checkbox or button
+- Show what users can expect
+- A good pattern can be using filtering to fill in a sentence
+   
+  I am _______ I am looking for _______
+
+       Dropdown                 Dropdown
+
+
+
+
 
 - Chanel 
 - Léonie Watson
