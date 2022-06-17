@@ -45,3 +45,12 @@ margin: 0;
 When `@layer` is used in a media query and it does not currently equate to `true`, the layer will not be used in the Layer Order. When that changes and the media query equates to true `@layer` will be re-evaluated.
 
 Support for @layer has experimental support in most browsers.
+
+
+Sources:
+
+- B., & B. (2021, 15 september). The Future of CSS: Cascade Layers (CSS @layer). Bram.Us. Geraadpleegd op 17 juni 2022, van https://www.bram.us/2021/09/15/the-future-of-css-cascade-layers-css-at-layer/
+
+- CSS Tricks. (z.d.). css cascade layers - Google Zoeken. Geraadpleegd op 17 juni 2022, van https://www.google.com/search?q=css+cascade+layers&oq=css+cascade+layers&aqs=chrome..69i57j0i512j0i20i263i512j0i22i30l2j69i65j69i60l2.3173j0j7&sourceid=chrome&ie=UTF-8
+
+- Smashing Magazine. (2022, 24 januari). Getting Started With CSS Cascade Layers. Geraadpleegd op 17 juni 2022, van https://www.smashingmagazine.com/2022/01/introduction-css-cascade-layers/
