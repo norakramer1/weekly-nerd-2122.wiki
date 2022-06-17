@@ -95,4 +95,23 @@ School differs wildly from the work field
 - Deployment is done using Azure and Azure devops pipelines
 
 - Léonie Watson
-- Rian Rietveld -> gemist ivm testen voor HCD
+Léonie gave a talk about using the web when you can't see and the different tools developers (do not) use to make the experiences of people like Léonie better. She started off by saying she wants an audio equivalent of the web, and while she is able to use the web, it is not a pleasureable experience. To her, good UX is wellstructered, pleasurable, straightforward and simple. Since she can not see she showed some examples of how she experiences certain aspects of the web. She told us about the importance of voices in screen readers on the web. There are a lot of possibilities when using voice and the technology to make text-to-speech voices more human is on it's way. She told us standard voices are robot-like and "bad". Using custom voices and even punctuation can more effectively relay a message.
+
+### Neural speech synthehis
+- Is only used for cloud machines like Alexa because the voices need to be local
+
+#### Content
+- Describe images with ALT text
+- Describe image even if it's decorative
+- This way you can involve people in the experience even if they can't see
+- Not everyone reads everything on a page and screenreader-users have the ability to skip and skim content as well.
+
+### Write proper content
+- Use good punctuation
+- Don't change the punctuation for screenreader-users
+- Use grammer in the same way
+
+### Performance
+- Screenreader users listen to content fast so short, clear messages work best.
+
+- Rian Rietveld -> gemist ivm testen met Eric voor HCD
