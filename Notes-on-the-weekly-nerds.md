@@ -7,14 +7,14 @@ When developing websites for her own clients she prioritizes interaction but als
 
 - Alvaro Montoro
 Alvaro is UI manager at VISA and CSS expert. He uses CSS for work but it's also a hobby. Besides styling CSS can also be used for: 
-Accessibility by using color contrast, reduces motion, listening to user preferences by using `preers-color-scheme-light or -dark` and even for video subtitles.
-
-Drawing by using clip-path, blend-mode, transforms or filters and masks.
-
-Coding by 
+Accessibility by using color contrast, reduces motion, listening to user preferences by using `prefers-color-scheme-light or -dark` and even for video subtitles. Drawing by using clip-path, blend-mode, transforms or filters and masks. Coding by using pseudo-random CSS.
  
 - Fenna de Wilde
+Fenna de Wilde is frontend developer at Bakken & Bæck. She studied CMD at the HvA as well. In her talk she told us she has only been working at Bakken & Bæck for a month or two and she will also show us some projects she worked on while working at Build in Amsterdam. She first showed us her work for the Moooi website and told us how she took special care for accessibility while also prioritising design. Then she showed us her work for the outdoor brand Mammut. They built a website to promote a new product, they focused heavily on animation and creating a digital expericience of the place they shot the campaign images.
+
+
 - Krijn Hoetmer
+Krijn Hoetmer is frontend web developer. In his talk he showed us how he made a digital badminton 
 - Vitaly Friedman
 - Chanel 
 - Léonie Watson
