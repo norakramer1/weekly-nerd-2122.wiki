@@ -56,7 +56,10 @@ As you can see, telling Speech Synthesis applications information like this can 
 + `p` and `s` for paragraphs and sentences 
 + `sub` which takes `alias` and replaces the written text with whatever is put inside `alias`
 + `mark` which is empty but used to create a specific marker in the text
-+ `prosody` which can be 
++ `prosody` which can be used to customise pitch, rate and volume and can be used to lower the voice pitch or slow down a sentence.
++ `emphasis` which takes `level` and can be used to add or remove emphasis to a sentence.
++ `par` which makes it able to play multiple media elements at once. You can set the time it starts, sound level and fading of different sounds.
++ `phoneme` 
 
 ## Sources
 
