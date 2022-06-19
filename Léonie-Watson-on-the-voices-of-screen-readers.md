@@ -59,11 +59,15 @@ As you can see, telling Speech Synthesis applications information like this can 
 + `prosody` which can be used to customise pitch, rate and volume and can be used to lower the voice pitch or slow down a sentence.
 + `emphasis` which takes `level` and can be used to add or remove emphasis to a sentence.
 + `par` which makes it able to play multiple media elements at once. You can set the time it starts, sound level and fading of different sounds.
-+ `phoneme` 
++ `phoneme` is used to create custom pronunciations of word inline
++ `voice` which allows you to use more than one voice in a text, interestingly you can give it a `gender` attribute which take `male`, `female` or `neutral`
++ `language` in which you can set a custom language and even have multiple languages in a single text
+
+I did not know there where so many possibilities with SSML and when it comes to accessibility it can be really vital that a screen reader pronounces a date the correct way and I hope that we start thinking about these things when it comes to accessibility in the future. 
 
 ## Sources
 
-- I Used The Web For A Day Using A Screen Reader. (2018, 19 december). Smashing Magazine. Geraadpleegd op 17 juni 2022, van https://www.smashingmagazine.com/2018/12/voiceover-screen-reader-web-apps/
+- I Used The Web For A Day Using A Screen Reader. (2018, 19 December). Smashing Magazine. Geraadpleegd op 17 juni 2022, van https://www.smashingmagazine.com/2018/12/voiceover-screen-reader-web-apps/
 
 - Q. (2022, 19 januari). Gender Less Voice. GenderLess Voice. Geraadpleegd op 17 juni 2022, van https://www.genderlessvoice.com/
 
